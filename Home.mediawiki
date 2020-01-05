@@ -7,17 +7,23 @@ The below might become the new ISA table at one point ;-)
 
 {| class="wikitable"
 |-
-! Header 1
-! Header 2
-! Header 3
+! xxx
+! Assembly
+! b15 .. b12
+! b11 .. b8
+! b7 .. b4
+! b3 .. b0
+! Type
+! Comment
 |-
-| row 1 cell 1
-| row 1 cell 2
-| row 1 cell 3
-|-
-| row 2 cell 1
-| row 2 cell 2
-| row 2 cell 3
+| jump and link by immediate
+| jal rd, address
+| 0000
+| xxxx
+| rd
+| 0010
+| J long
+| jump to immB, rd = pc+4
 |}
 
 |                             | Assembly             | b15 .. b12 | b11 .. b8 | b7 .. b4 | b3 .. b0 | Type   |  
