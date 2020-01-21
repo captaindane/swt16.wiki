@@ -1,6 +1,5 @@
 Welcome to the swt16 wiki!
 
-swt16 is a sweet 16 bit processor.
-It is written in Verilog and comes with a simulation environment using Verilator.
+swt16 is a 16-bit, 5-stage RISC processor. RTL description is provided in Verilog. The project includes a simulator and various example programs.
 
 This is a work in progress.
